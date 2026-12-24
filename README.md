@@ -1,6 +1,6 @@
 # Hi there, I'm Bahae 👋
 
-Welcome to my GitHub profile! I'm a Software Engineer graduated from the International University of Rabat (UIR) in Morocco, and Master's student in Artificial Intelligence in France, with a love for creating web and mobile applications and exploring new technologies.
+I'm a Software Engineer graduated from the International University of Rabat (UIR) in Morocco, and Master's student in Artificial Intelligence in France, with a love for creating web and mobile applications and exploring new technologies.
 
 ## About Me
 
@@ -14,6 +14,4 @@ Welcome to my GitHub profile! I'm a Software Engineer graduated from the Interna
 - **Backend:** Spring Boot, Flask, Hibernate, Swagger
 - **Template Engines:** Jinja, Thymeleaf
 - **Databases:** MySQL, PostgreSQL, SQLite, NoSQL
-- **Python Libraries:** pandas, matplotlib, requests, smtplib, sqlalchemy, selenium, bs4 (BeautifulSoup)
-- **JS Libraries:** bodyParser, axios
-- **Tools:** Git, GitHub, REST APIs, VS Code, UML, Talend
+- **Tools:** Docker, Git, GitHub, REST APIs, VS Code, UML, Talend
